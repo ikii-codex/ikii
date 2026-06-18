@@ -1,0 +1,12 @@
+{
+  "name": "source-fetcher-pro",
+  "version": "1.0.0",
+  "description": "Ambil source code dari URL manapun — auto kirim file ke Telegram. Built by IkiiCodex.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["source", "fetcher", "cors", "telegram", "ikiicodex"],
+  "author": "IkiiCodex",
+  "license": "MIT"
+}
